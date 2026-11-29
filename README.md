@@ -1,6 +1,6 @@
 # Cześć! 👋 Jestem Mateusz
 
-🎯 **Student Informatyki (Inż.) @ UMK | Aspiring SOC Analyst / Security Engineer**
+🎯 **Student Informatyki (Inż.) @ UMK | Aspiring Security Engineer**
 
 Jestem studentem III roku informatyki inżynierskiej na Uniwersytecie Mikołaja Kopernika w Toruniu. Interesuję się cyberbezpieczeństwem, sieciami komputerowymi oraz administracją usługami na Linuksie. 
 
