@@ -1,51 +1,58 @@
 # Cześć! 👋 Jestem Mateusz
 
-💻 **Młody programista / Junior Full-Stack Developer**
+🎯 **Student Informatyki (Inż.) @ UMK | Aspiring SOC Analyst / Security Engineer**
 
-Aktualnie intensywnie rozwijam swoje umiejętności w tworzeniu nowoczesnych, pełnostosowych aplikacji internetowych. Łączę logikę backendu z dynamicznym frontendem, a każdy nowy projekt to dla mnie okazja do nauki najlepszych praktyk. Posiadam również solidne podstawy z języków niższego poziomu i obiektowych, co ułatwia mi zrozumienie złożonych problemów.
+Jestem studentem III roku informatyki inżynierskiej na Uniwersytecie Mikołaja Kopernika w Toruniu. Interesuję się cyberbezpieczeństwem, sieciami komputerowymi oraz administracją usługami na Linuksie. 
 
-### 🚀 Co potrafię i czego się uczę?
-- 🐍 Piszę aplikacje na średniozaawansowanym poziomie w **Pythonie**.
-- 🌐 Tworzę nowoczesne i responsywne interfejsy w **React** z wykorzystaniem **TailwindCSS**.
-- ⚙️ Rozwijam zaplecze serwerowe i API przy pomocy **Node.js**.
-- 🗄️ Projektuję relacyjne bazy danych i swobodnie korzystam z **PostgreSQL / SQL**.
-- 🧠 Aktywnie wykorzystuję narzędzia AI do optymalizacji kodu, nauki i pair programmingu.
-- 🌱 Aktualnie pracuję nad: ...
+Łączę wiedzę o działaniu systemów i sieci z pisaniem skryptów oraz aplikacji w Pythonie i C++. Praktyczne umiejętności rozwijam na platformie TryHackMe oraz w środowiskach wirtualnych.
+
+---
+
+### 🚀 Co robię i czego się uczę?
+- 🛡️ **Cyberbezpieczeństwo:** Przerabiam praktyczne laboratoria i ścieżki na TryHackMe.
+- 🌐 **Sieci i administracja Linux:** Konfiguruję podstawowe usługi sieciowe (m.in. BIND DNS, Apache) i zgłębiam działanie sieci.
+- 🐍 **Automatyzacja & Skrypty:** Piszę skrypty w Pythonie (m.in. web scraping, boty integracyjne z API).
+- 🎮 **Programowanie i projekty:** Tworzę aplikacje w C++/Qt, gry oraz narzędzia wspierające codzienną pracę.
+
+---
 
 ### 🛠️ Mój Tech Stack
 
-**Frontend:**  
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+**Systemy i bezpieczeństwo:**
+- **Systemy:** Linux (Debian, Kali Linux), Windows, macOS
+- **Wirtualizacja:** VMware Workstation
+- **Praktyka:** TryHackMe, Wireshark
 
-**Backend & Bazy danych:**  
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+**Sieci i usługi:**
+- Protokoły sieciowe, DNS, DHCP, Apache
 
-**Inne języki programowania:**  
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+**Programowanie & Bazy danych:**
+- **Języki:** Python, C++, C, Java, SQL
+- **Biblioteki / narzędzia:** aiogram, pygame, pandas
+- **Bazy danych:** PostgreSQL, SQLite
 
-**AI & Prompt Engineering:**  
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Copilot](https://img.shields.io/badge/github%20copilot-%23181717.svg?style=for-the-badge&logo=githubcopilot&logoColor=white)
-
-**Narzędzia:**  
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
-### ⚡ Poza kodowaniem...
-Nie samym kodem człowiek żyje! Kiedy odchodzę od klawiatury, znajdziesz mnie:
-- 🏃‍♂️ Biegającego lub przerzucającego ciężary na **siłowni**.
-- 🏐 Grającego w **siatkówkę**.
-- 🚗 W garażu – jestem wielkim fanem motoryzacji i z przyjemnością samodzielnie pracuję przy samochodach.
-
-### 📫 Jak się ze mną skontaktować?
-- **LinkedIn:** [Mateusz Bogacki](www.linkedin.com/in/mateusz-bogacki-479b05344)
-- **Email:** [mateuszbogacki0@gmail.co]
+**Narzędzia:**
+- Git & GitHub, Docker, Bash, Arduino
 
 ---
-⭐️ *Zawsze otwarty na nowe wyzwania technologiczne i ciekawą współpracę!*
+
+### 🎮 Wybrane projekty
+- **Gra Tower Defense** – autorska gra typu tower defense z logiką rozgrywki, fal przeciwników i zarządzaniem zasobami.
+- **Wizualizacja graficzna algorytmów** – aplikacja umożliwiająca graficzną wizualizację algorytmów, modyfikację danych wejściowych oraz analizę przebiegu ich działania.
+- **Boty i skrypty w Pythonie** – automatyzacja zadań, web scraping oraz obsługa integracji z API, machine learning.
+
+---
+
+### ⚡ Poza monitorem...
+Kiedy odchodzę od terminala:
+- 🏋️‍♂️ Trzymam formę na siłowni.
+- 🚗 Pasjonuję się motoryzacją i dłubię przy samochodach.
+- 🎮 Od czasu do czasu gram w Counter-Strike'a lub klasyczne RPG.
+
+---
+
+### 📫 Jak się ze mną skontaktować?
+- 💼 **LinkedIn:** [Mateusz Bogacki](https://www.linkedin.com)
+- 📧 **E-mail:** [mateuszbogacki0@gmail.com](mailto:mateuszbogacki0@gmail.com)
+
+⭐️ *Otwarty na wymianę wiedzy, projekty oraz propozycje stażu lub pracy w IT / Cybersecurity!*
